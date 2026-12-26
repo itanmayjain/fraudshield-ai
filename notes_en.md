@@ -19,3 +19,8 @@
 1. What I did: Computed df.corr(), drew a heatmap and a boxplot, and found the columns most related to fraud.
 2. Why: To find which features are most useful for catching fraud.
 3. Result: V17 (-0.33), V14 (-0.30), V12 (-0.26), V10 (-0.22) and V16 (-0.20) are most related to fraud. All are negative, and none exceeds 0.33, so a single feature is not enough and a model is needed.
+
+## Day 5 - Notebook cleanup and GitHub upload
+1. What I did: Added English headings to the notebook, ran all cells so outputs are saved, and uploaded the notebook, notes and README to GitHub.
+2. Why: So the project is easy to read for recruiters and my progress is saved online.
+3. Result: 01_eda.ipynb, README.md, notes_en.md and .gitignore are in the fraudshield-ai repo. The dataset was not uploaded because of its size.
