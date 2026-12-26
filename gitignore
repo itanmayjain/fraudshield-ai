@@ -1,0 +1,9 @@
+# Large dataset (download from Kaggle)
+creditcard.csv
+data/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
